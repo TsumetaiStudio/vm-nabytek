@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-shop — VM-Nábytek</title>
+    <meta name="description" content="E-shop VM-Nábytek. Katalog kvalitního nábytku — kuchyně, skříně, stoly, postele a další.">
+    <meta property="og:title" content="E-shop — VM-Nábytek">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://vm-nabytek.cz/eshop.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Přeskočit na obsah</a>
+
+    <nav class="navbar scrolled" role="navigation" aria-label="Hlavní navigace">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="favicon.svg" alt="VM-Nábytek logo" width="40" height="40">
+                VM-Nábytek
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Úvod</a></li>
+                <li><a href="o-nas.html" class="nav-link">O&nbsp;nás</a></li>
+                <li><a href="eshop.html" class="nav-link active">E-shop</a></li>
+                <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                <li><a href="kosik.html" class="nav-link" id="cart-nav-link">Košík <span id="cart-count" style="background:var(--primary);color:#fff;border-radius:50%;padding:1px 7px;font-size:0.75rem;margin-left:4px;display:none;">0</span></a></li>
+            </ul>
+            <button class="nav-burger" aria-label="Otevřít menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay"></div>
+    <div class="nav-mobile">
+        <a href="index.html" class="nav-link">Úvod</a>
+        <a href="o-nas.html" class="nav-link">O&nbsp;nás</a>
+        <a href="eshop.html" class="nav-link">E-shop</a>
+        <a href="kosik.html" class="nav-link">Košík</a>
+        <a href="kontakt.html" class="nav-link">Kontakt</a>
+    </div>
+
+    <main id="main-content">
+
+        <section class="page-header">
+            <div class="container">
+                <span class="section-label">Katalog nábytku</span>
+                <h1 class="section-title">E-shop</h1>
+                <p class="section-desc">
+                    Prohlédněte si náš katalog nábytku. Každý kus můžeme přizpůsobit
+                    vašim požadavkům na míru.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <!-- Filter bar -->
+                <div class="filter-bar" id="filter-bar">
+                    <button class="filter-btn active" data-category="all">Vše</button>
+                    <button class="filter-btn" data-category="kuchyne">Kuchyně</button>
+                    <button class="filter-btn" data-category="skrine">Skříně</button>
+                    <button class="filter-btn" data-category="stoly">Stoly</button>
+                    <button class="filter-btn" data-category="postele">Postele</button>
+                    <button class="filter-btn" data-category="ostatni">Ostatní</button>
+                </div>
+
+                <!-- Products grid -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Rendered by JS -->
+                </div>
+
+                <div id="products-empty" class="cart-empty hidden">
+                    <div class="cart-empty-icon">📦</div>
+                    <h3>Žádné produkty v&nbsp;této kategorii</h3>
+                    <p style="color: var(--gray-500); margin-top: 8px;">Zkuste vybrat jinou kategorii.</p>
+                </div>
+
+                <div id="products-loading" class="text-center" style="padding: 80px 0;">
+                    <p style="color: var(--gray-500);">Načítám produkty...</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">VM-Nábytek</div>
+                    <p class="footer-desc">Zakázkový nábytek a&nbsp;kuchyně na míru.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Navigace</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Úvod</a></li>
+                        <li><a href="o-nas.html" class="footer-link">O&nbsp;nás</a></li>
+                        <li><a href="eshop.html" class="footer-link">E-shop</a></li>
+                        <li><a href="kontakt.html" class="footer-link">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Služby</h4>
+                    <ul class="footer-links">
+                        <li><a href="eshop.html?cat=kuchyne" class="footer-link">Kuchyně na míru</a></li>
+                        <li><a href="eshop.html?cat=skrine" class="footer-link">Vestavěné skříně</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Kontakt</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+420123456789" class="footer-link">+420 123 456 789</a></li>
+                        <li><a href="mailto:info@vm-nabytek.cz" class="footer-link">info@vm-nabytek.cz</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 VM-Nábytek. Všechna práva vyhrazena.</span>
+                <span>Web vytvořilo <a href="https://webzitra.cz" target="_blank" rel="noopener">WebZítra</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cookie-banner" role="dialog" aria-label="Nastavení cookies">
+        <p class="cookie-banner-text">Tento web používá cookies. <a href="#">Více informací</a></p>
+        <div class="cookie-banner-actions">
+            <button class="cookie-btn cookie-btn-reject">Odmítnout</button>
+            <button class="cookie-btn cookie-btn-accept">Přijmout</button>
+        </div>
+    </div>
+    <button class="scroll-top" aria-label="Zpět nahoru">&#8593;</button>
+    <script src="js/main.js?v=1"></script>
+    <script src="js/eshop.js?v=1"></script>
+</body>
+</html>

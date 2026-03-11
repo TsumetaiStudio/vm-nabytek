@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stránka nenalezena — VM-Nábytek</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+    <nav class="navbar scrolled" role="navigation" aria-label="Hlavní navigace">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="favicon.svg" alt="VM-Nábytek logo" width="40" height="40">
+                VM-Nábytek
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Úvod</a></li>
+                <li><a href="o-nas.html" class="nav-link">O&nbsp;nás</a></li>
+                <li><a href="eshop.html" class="nav-link">E-shop</a></li>
+                <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <button class="nav-burger" aria-label="Otevřít menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay"></div>
+    <div class="nav-mobile">
+        <a href="index.html" class="nav-link">Úvod</a>
+        <a href="eshop.html" class="nav-link">E-shop</a>
+        <a href="kontakt.html" class="nav-link">Kontakt</a>
+    </div>
+
+    <main id="main-content" style="min-height: 80vh; display: flex; align-items: center; justify-content: center;">
+        <div class="text-center" style="padding: 40px;">
+            <h1 style="font-size: 6rem; color: var(--primary); line-height: 1;">404</h1>
+            <h2 style="margin: 16px 0 8px;">Stránka nenalezena</h2>
+            <p style="color: var(--gray-500); margin-bottom: 32px;">
+                Omlouváme se, ale hledaná stránka neexistuje.
+            </p>
+            <a href="index.html" class="btn btn-primary btn-lg">Zpět na úvod</a>
+        </div>
+    </main>
+
+    <script src="js/main.js?v=1"></script>
+</body>
+</html>

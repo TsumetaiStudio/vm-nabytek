@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VM-Nábytek — Zakázkový nábytek a&nbsp;kuchyně na míru</title>
+    <meta name="description" content="VM-Nábytek — prémiový zakázkový nábytek a kuchyně na míru. Kvalitní řemeslná práce, moderní design, osobní přístup.">
+
+    <!-- OG -->
+    <meta property="og:title" content="VM-Nábytek — Zakázkový nábytek a kuchyně na míru">
+    <meta property="og:description" content="Prémiový zakázkový nábytek a kuchyně na míru. Kvalitní řemeslná práce, moderní design.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vm-nabytek.cz/">
+    <meta property="og:locale" content="cs_CZ">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css?v=1">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://vm-nabytek.cz/">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FurnitureStore",
+        "name": "VM-Nábytek",
+        "description": "Zakázkový nábytek a kuchyně na míru",
+        "url": "https://vm-nabytek.cz",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "CZ"
+        },
+        "priceRange": "$$"
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to content -->
+    <a href="#main-content" class="skip-to-content">Přeskočit na obsah</a>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Hlavní navigace">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="favicon.svg" alt="VM-Nábytek logo" width="40" height="40">
+                VM-Nábytek
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Úvod</a></li>
+                <li><a href="o-nas.html" class="nav-link">O&nbsp;nás</a></li>
+                <li><a href="eshop.html" class="nav-link">E-shop</a></li>
+                <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                <li><a href="kontakt.html" class="nav-cta">Nezávazná poptávka</a></li>
+            </ul>
+
+            <button class="nav-burger" aria-label="Otevřít menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile nav -->
+    <div class="nav-overlay"></div>
+    <div class="nav-mobile">
+        <a href="index.html" class="nav-link">Úvod</a>
+        <a href="o-nas.html" class="nav-link">O&nbsp;nás</a>
+        <a href="eshop.html" class="nav-link">E-shop</a>
+        <a href="kontakt.html" class="nav-link">Kontakt</a>
+        <a href="kontakt.html" class="nav-cta">Nezávazná poptávka</a>
+    </div>
+
+    <main id="main-content">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1920&q=80');"></div>
+            <canvas id="hero-canvas" class="hero-canvas"></canvas>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">Řemeslná tradice &amp; moderní design</div>
+                <h1 class="hero-title">
+                    Nábytek na míru,<br><span class="highlight">který vypráví příběh</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Zakázkové kuchyně, skříně a&nbsp;nábytek z&nbsp;kvalitních materiálů.
+                    Osobní přístup, precizní zpracování, dodání přesně podle vašich představ.
+                </p>
+                <div class="hero-actions">
+                    <a href="kontakt.html" class="btn btn-primary btn-lg">Nezávazná poptávka</a>
+                    <a href="eshop.html" class="btn btn-outline btn-lg">Prohlédnout e-shop</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number" data-count="15" data-suffix="+">0</div>
+                        <div class="hero-stat-label">Let zkušeností</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number" data-count="800" data-suffix="+">0</div>
+                        <div class="hero-stat-label">Spokojených klientů</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number" data-count="100" data-suffix="%">0</div>
+                        <div class="hero-stat-label">Zakázkový nábytek</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURED SERVICES ===== -->
+        <section class="section" id="sluzby">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-label">Co nabízíme</span>
+                    <h2 class="section-title">Nábytek pro každý prostor</h2>
+                    <p class="section-desc">
+                        Od moderních kuchyní po klasické skříně — každý kus navrhujeme
+                        a&nbsp;vyrábíme přesně podle vašich požadavků.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="card animate-on-scroll stagger-1">
+                        <div class="card-icon">🍳</div>
+                        <h3 class="card-title">Kuchyně na míru</h3>
+                        <p class="card-text">
+                            Moderní i&nbsp;klasické kuchyňské linky navržené přesně
+                            pro váš prostor. Od návrhu po montáž.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-2">
+                        <div class="card-icon">🚪</div>
+                        <h3 class="card-title">Vestavěné skříně</h3>
+                        <p class="card-text">
+                            Maximální využití prostoru s&nbsp;vestavěnými skříněmi
+                            na míru. Posuvné i&nbsp;otevírací systémy.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-3">
+                        <div class="card-icon">🛋️</div>
+                        <h3 class="card-title">Obývací nábytek</h3>
+                        <p class="card-text">
+                            TV stěny, knihovny, komody a&nbsp;příborníky.
+                            Design, který ladí s&nbsp;vaším interiérem.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-4">
+                        <div class="card-icon">🛏️</div>
+                        <h3 class="card-title">Ložnicový nábytek</h3>
+                        <p class="card-text">
+                            Postele, noční stolky a&nbsp;šatní skříně.
+                            Komfort a&nbsp;estetika pro klidný spánek.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-5">
+                        <div class="card-icon">💼</div>
+                        <h3 class="card-title">Kancelářský nábytek</h3>
+                        <p class="card-text">
+                            Pracovní stoly, regály a&nbsp;úložné systémy
+                            pro domácí i&nbsp;firemní kanceláře.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-6">
+                        <div class="card-icon">🏠</div>
+                        <h3 class="card-title">Kompletní interiéry</h3>
+                        <p class="card-text">
+                            Celkový návrh interiéru od podlahy po strop.
+                            Sladíme nábytek, barvy i&nbsp;materiály.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOW IT WORKS ===== -->
+        <section class="section section-dark" id="proces">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-label">Jak to funguje</span>
+                    <h2 class="section-title">Od představy k&nbsp;hotovému nábytku</h2>
+                    <p class="section-desc">
+                        Jednoduchý proces ve 4 krocích — od první konzultace
+                        po finální montáž u&nbsp;vás doma.
+                    </p>
+                </div>
+
+                <div class="process-grid animate-on-scroll">
+                    <div class="process-step">
+                        <h3 class="process-title">Konzultace</h3>
+                        <p class="process-text">
+                            Sejdeme se, probereme vaše představy, změříme prostor
+                            a&nbsp;navrhneme řešení.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <h3 class="process-title">Návrh &amp; vizualizace</h3>
+                        <p class="process-text">
+                            Připravíme 3D vizualizaci, vybereme materiály
+                            a&nbsp;odsouhlasíme finální podobu.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <h3 class="process-title">Výroba</h3>
+                        <p class="process-text">
+                            Nábytek vyrábíme v&nbsp;naší dílně z&nbsp;kvalitních materiálů
+                            s&nbsp;důrazem na detail.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <h3 class="process-title">Montáž</h3>
+                        <p class="process-text">
+                            Profesionální montáž přímo u&nbsp;vás. Předáme hotový
+                            nábytek připravený k&nbsp;okamžitému použití.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PORTFOLIO ===== -->
+        <section class="section" id="portfolio">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-label">Naše realizace</span>
+                    <h2 class="section-title">Ukázky z&nbsp;našich projektů</h2>
+                    <p class="section-desc">
+                        Prohlédněte si výběr z&nbsp;našich posledních realizací.
+                        Každý kus je originál vytvořený na míru.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-card animate-on-scroll stagger-1">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Moderní kuchyně v bílé s dřevěnými akcenty" loading="lazy">
+                        <div class="portfolio-card-overlay">
+                            <h3 class="portfolio-card-title">Moderní kuchyně</h3>
+                            <span class="portfolio-card-category">Kuchyně na míru</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-card animate-on-scroll stagger-2">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" alt="Vestavěná skříň v ložnici" loading="lazy">
+                        <div class="portfolio-card-overlay">
+                            <h3 class="portfolio-card-title">Vestavěná skříň</h3>
+                            <span class="portfolio-card-category">Vestavěné skříně</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-card animate-on-scroll stagger-3">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80" alt="Obývací pokoj s TV stěnou na míru" loading="lazy">
+                        <div class="portfolio-card-overlay">
+                            <h3 class="portfolio-card-title">Obývací stěna</h3>
+                            <span class="portfolio-card-category">Obývací nábytek</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4 animate-on-scroll">
+                    <a href="o-nas.html#galerie" class="btn btn-outline-dark btn-lg">Zobrazit všechny realizace</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHY US ===== -->
+        <section class="section section-gray" id="proc-my">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-label">Proč VM-Nábytek</span>
+                    <h2 class="section-title">Co nás odlišuje od&nbsp;konkurence</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="card animate-on-scroll stagger-1">
+                        <div class="card-icon">✨</div>
+                        <h3 class="card-title">Řemeslná kvalita</h3>
+                        <p class="card-text">
+                            Každý kus nábytku vyrábíme ručně s&nbsp;důrazem na precizní
+                            zpracování a&nbsp;trvanlivost.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-2">
+                        <div class="card-icon">📐</div>
+                        <h3 class="card-title">Přesně na míru</h3>
+                        <p class="card-text">
+                            Žádné kompromisy — nábytek navrhujeme přesně podle vašeho
+                            prostoru, stylu a&nbsp;rozpočtu.
+                        </p>
+                    </div>
+                    <div class="card animate-on-scroll stagger-3">
+                        <div class="card-icon">🤝</div>
+                        <h3 class="card-title">Osobní přístup</h3>
+                        <p class="card-text">
+                            Od prvního setkání po předání klíčů — komunikujete přímo
+                            s&nbsp;námi, žádné call centrum.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA ===== -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-label">Začněme spolu</span>
+                    <h2 class="section-title">Máte představu o&nbsp;novém nábytku?</h2>
+                    <p class="section-desc">
+                        Napište nám nebo zavolejte — nezávazná konzultace je zdarma.
+                        Rádi za vámi přijedeme a&nbsp;probereme vaše požadavky.
+                    </p>
+                    <div class="mt-4">
+                        <a href="kontakt.html" class="btn btn-primary btn-lg">Nezávazná poptávka</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">VM-Nábytek</div>
+                    <p class="footer-desc">
+                        Zakázkový nábytek a&nbsp;kuchyně na míru. Kvalitní řemeslná práce,
+                        moderní design, osobní přístup.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Navigace</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Úvod</a></li>
+                        <li><a href="o-nas.html" class="footer-link">O&nbsp;nás</a></li>
+                        <li><a href="eshop.html" class="footer-link">E-shop</a></li>
+                        <li><a href="kontakt.html" class="footer-link">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Služby</h4>
+                    <ul class="footer-links">
+                        <li><a href="eshop.html?cat=kuchyne" class="footer-link">Kuchyně na míru</a></li>
+                        <li><a href="eshop.html?cat=skrine" class="footer-link">Vestavěné skříně</a></li>
+                        <li><a href="eshop.html?cat=stoly" class="footer-link">Stoly a&nbsp;jídelny</a></li>
+                        <li><a href="eshop.html?cat=ostatni" class="footer-link">Ostatní nábytek</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Kontakt</h4>
+                    <ul class="footer-links">
+                        <li><span class="footer-link">VM-Nábytek s.r.o.</span></li>
+                        <li><a href="tel:+420123456789" class="footer-link">+420 123 456 789</a></li>
+                        <li><a href="mailto:info@vm-nabytek.cz" class="footer-link">info@vm-nabytek.cz</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 VM-Nábytek. Všechna práva vyhrazena.</span>
+                <span>Web vytvořilo <a href="https://webzitra.cz" target="_blank" rel="noopener">WebZítra</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie banner -->
+    <div class="cookie-banner" role="dialog" aria-label="Nastavení cookies">
+        <p class="cookie-banner-text">
+            Tento web používá cookies pro zajištění nejlepšího zážitku.
+            <a href="#">Více informací</a>
+        </p>
+        <div class="cookie-banner-actions">
+            <button class="cookie-btn cookie-btn-reject">Odmítnout</button>
+            <button class="cookie-btn cookie-btn-accept">Přijmout</button>
+        </div>
+        <p class="cookie-credit">Web vytvořilo <a href="https://webzitra.cz">WebZítra</a> —
+        v&nbsp;případě zájmu nás kontaktujte na <a href="https://webzitra.cz">webzitra.cz</a></p>
+    </div>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" aria-label="Zpět nahoru">&#8593;</button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js"></script>
+    <script src="js/hero-3d.js?v=1"></script>
+    <script src="js/main.js?v=1"></script>
+</body>
+</html>

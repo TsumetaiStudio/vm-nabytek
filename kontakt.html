@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt — VM-Nábytek</title>
+    <meta name="description" content="Kontaktujte VM-Nábytek. Nezávazná konzultace zdarma. Nábytek a kuchyně na míru.">
+    <meta property="og:title" content="Kontakt — VM-Nábytek">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://vm-nabytek.cz/kontakt.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Přeskočit na obsah</a>
+
+    <nav class="navbar scrolled" role="navigation" aria-label="Hlavní navigace">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="favicon.svg" alt="VM-Nábytek logo" width="40" height="40">
+                VM-Nábytek
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Úvod</a></li>
+                <li><a href="o-nas.html" class="nav-link">O&nbsp;nás</a></li>
+                <li><a href="eshop.html" class="nav-link">E-shop</a></li>
+                <li><a href="kontakt.html" class="nav-link active">Kontakt</a></li>
+                <li><a href="kontakt.html" class="nav-cta">Nezávazná poptávka</a></li>
+            </ul>
+            <button class="nav-burger" aria-label="Otevřít menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay"></div>
+    <div class="nav-mobile">
+        <a href="index.html" class="nav-link">Úvod</a>
+        <a href="o-nas.html" class="nav-link">O&nbsp;nás</a>
+        <a href="eshop.html" class="nav-link">E-shop</a>
+        <a href="kontakt.html" class="nav-link">Kontakt</a>
+        <a href="kontakt.html" class="nav-cta">Nezávazná poptávka</a>
+    </div>
+
+    <main id="main-content">
+
+        <section class="page-header">
+            <div class="container">
+                <span class="section-label">Ozvěte se nám</span>
+                <h1 class="section-title">Kontakt</h1>
+                <p class="section-desc">
+                    Nezávazná konzultace zdarma. Rádi odpovíme na všechny vaše dotazy.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-layout">
+                    <!-- Info + map -->
+                    <div class="animate-on-scroll">
+                        <h2 style="font-size: var(--font-size-h3); margin-bottom: 32px;">Kontaktní údaje</h2>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div>
+                                <div class="contact-info-label">Adresa</div>
+                                <div class="contact-info-value">VM-Nábytek s.r.o.<br>Průmyslová 123, Praha</div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📞</div>
+                            <div>
+                                <div class="contact-info-label">Telefon</div>
+                                <div class="contact-info-value">
+                                    <a href="tel:+420123456789" style="color: var(--dark);">+420 123 456 789</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">✉️</div>
+                            <div>
+                                <div class="contact-info-label">E-mail</div>
+                                <div class="contact-info-value">
+                                    <a href="mailto:info@vm-nabytek.cz" style="color: var(--dark);">info@vm-nabytek.cz</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">🕐</div>
+                            <div>
+                                <div class="contact-info-label">Otevírací doba</div>
+                                <div class="contact-info-value">
+                                    Po–Pá: 8:00 – 17:00<br>
+                                    So: po domluvě
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-map">
+                            <iframe src="https://maps.google.com/maps?q=Praha+Průmyslová&t=m&z=14&ie=UTF8&iwloc=&output=embed"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade" title="Mapa — VM-Nábytek"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="animate-on-scroll" style="transition-delay: 0.2s;">
+                        <h2 style="font-size: var(--font-size-h3); margin-bottom: 32px;">Napište nám</h2>
+                        <form id="contact-form" action="/api/contact" method="POST">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Jméno a&nbsp;příjmení *</label>
+                                <input type="text" id="name" name="name" class="form-input" required minlength="2" placeholder="Jan Novák">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" class="form-input" required placeholder="jan@email.cz">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Telefon</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+420 123 456 789">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="service">Mám zájem o</label>
+                                <select id="service" name="service" class="form-select">
+                                    <option value="">— Vyberte —</option>
+                                    <option value="kuchyne">Kuchyně na míru</option>
+                                    <option value="skrine">Vestavěné skříně</option>
+                                    <option value="obyvak">Obývací nábytek</option>
+                                    <option value="loznice">Ložnicový nábytek</option>
+                                    <option value="kancelar">Kancelářský nábytek</option>
+                                    <option value="jine">Jiné</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="message">Zpráva *</label>
+                                <textarea id="message" name="message" class="form-textarea" required minlength="10" placeholder="Popište prosím vaše představy..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-checkbox">
+                                    <input type="checkbox" name="gdpr" required>
+                                    Souhlasím se zpracováním osobních údajů za účelem odpovědi na poptávku. *
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Odeslat poptávku</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">VM-Nábytek</div>
+                    <p class="footer-desc">Zakázkový nábytek a&nbsp;kuchyně na míru.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Navigace</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Úvod</a></li>
+                        <li><a href="o-nas.html" class="footer-link">O&nbsp;nás</a></li>
+                        <li><a href="eshop.html" class="footer-link">E-shop</a></li>
+                        <li><a href="kontakt.html" class="footer-link">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Služby</h4>
+                    <ul class="footer-links">
+                        <li><a href="eshop.html?cat=kuchyne" class="footer-link">Kuchyně na míru</a></li>
+                        <li><a href="eshop.html?cat=skrine" class="footer-link">Vestavěné skříně</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Kontakt</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+420123456789" class="footer-link">+420 123 456 789</a></li>
+                        <li><a href="mailto:info@vm-nabytek.cz" class="footer-link">info@vm-nabytek.cz</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 VM-Nábytek. Všechna práva vyhrazena.</span>
+                <span>Web vytvořilo <a href="https://webzitra.cz" target="_blank" rel="noopener">WebZítra</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cookie-banner" role="dialog" aria-label="Nastavení cookies">
+        <p class="cookie-banner-text">Tento web používá cookies. <a href="#">Více informací</a></p>
+        <div class="cookie-banner-actions">
+            <button class="cookie-btn cookie-btn-reject">Odmítnout</button>
+            <button class="cookie-btn cookie-btn-accept">Přijmout</button>
+        </div>
+    </div>
+    <button class="scroll-top" aria-label="Zpět nahoru">&#8593;</button>
+    <script src="js/main.js?v=1"></script>
+    <script src="js/kontakt.js?v=1"></script>
+</body>
+</html>
